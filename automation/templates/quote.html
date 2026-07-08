@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: 'PretendardVariable', sans-serif; }
+</style>
+</head>
+<body>
+<div style="position: relative; width: 1080px; height: 1350px; overflow: hidden; background-color: #FAF9F7">
+
+  <div style="position: absolute; top: 84px; left: 0; right: 0; text-align: center; font-size: 28px; font-weight: 500; color: #A6A29D">{{DATE}}</div>
+
+  <div style="position: absolute; top: 148px; left: 0; right: 0; text-align: center; font-size: 34px; font-weight: 700; color: #6B6155">{{NUMBER}}</div>
+
+  <div style="position: absolute; top: 220px; left: 110px; right: 110px; text-align: center">
+    <div style="font-size: 66px; font-weight: 700; color: #1F1B16; line-height: 1.6; font-family: PretendardVariable">{{QUOTE}}</div>
+    <div style="margin-top: 40px; display: flex; align-items: center; justify-content: center; gap: 14px">
+      <div style="font-size: 34px; color: #85827D">— {{SOURCE}} —</div>
+    </div>
+  </div>
+
+  <div style="position: absolute; left: 0; right: 0; display: flex; justify-content: center; bottom: 220px">
+    <img src="{{CHAR_IMG}}" style="display: block; width: 420px; position: static">
+  </div>
+
+  <div style="position: absolute; left: 0; right: 0; bottom: 92px; text-align: center; font-size: 26px; color: #85827D">@muda_108</div>
+</div>
+</body>
+</html>

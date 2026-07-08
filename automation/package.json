@@ -1,0 +1,13 @@
+{
+  "name": "muda-daily-render",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Renders the daily MUDA Instagram/Twitter slide images from a content sheet.",
+  "type": "commonjs",
+  "scripts": {
+    "render": "node render.js"
+  },
+  "dependencies": {
+    "playwright": "^1.48.0"
+  }
+}

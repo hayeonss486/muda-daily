@@ -1,0 +1,26 @@
+/* Shared styles for all MUDA daily slide templates. Do not change colors/sizes
+   without checking against the reviewed 2a design in project/MUDA_속세는오늘도.dc.html */
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: 'PretendardVariable', sans-serif;
+  background: #FAF9F7;
+}
+.date {
+  position: absolute;
+  left: 0; right: 0;
+  text-align: center;
+  font-size: 28px;
+  font-weight: 500;
+  color: #A6A29D;
+}
+.watermark {
+  position: absolute;
+  left: 0; right: 0;
+  bottom: 92px;
+  text-align: center;
+  font-size: 26px;
+  color: #85827D;
+}
